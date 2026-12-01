@@ -147,6 +147,10 @@
 
   // ---- 更新履歴 ----
   var UPDATES = [
+    ["2026-12-01", "Ver 2.8.4", ["レギュレーション戦「燎原の週」", "Regulation Battle: Week of the Wildfire"], [
+      ["12/3（木）〜12/9（水）、炎と無のカードだけで戦うレギュレーション戦「燎原の週」を開きます。印を9つ集めると、絵違いの「紅蓮の総大将 ガルダイン」がもらえます", "From Dec 3 to Dec 9: a Regulation Battle with Fire and Neutral cards only. Collect 9 marks to earn the alt-art Galdine, Crimson Warlord."],
+      ["選定の儀の景品に、新しい絵違いを8枚足しました（12/5 から）", "Added 8 new alt-art cards as Daily Rite prizes (from Dec 5)."]
+    ]],
     ["2026-11-19", "Ver 2.8.3", ["カードの不具合の修正", "Card fixes"], [
       ["「星図の解読」で、選ばなかったカードが山札の底ではなく墓地へ送られていた不具合を直しました（カードの文のとおり、山札の底へ戻ります）", "Fixed “Star Chart” sending the cards you didn’t pick to the graveyard. As the card says, they now go to the bottom of your deck."],
       ["「星読みのユエ」の文に、選んだカードがそのターン コスト-1 になることと、残りが墓地へ行くことを書き足しました（動きは変わりません）", "“Yue the Stargazer” now says that the chosen card costs 1 less that turn and the rest go to your graveyard. How it works hasn’t changed."]
