@@ -1,8 +1,8 @@
 {
- "date": "2026-11-15",
+ "date": "2026-12-07",
  "title": {
-  "ja": "新しいゲーム『ジブンクロニクル』を公開しました",
-  "en": "My new game, “Jibun Chronicle”, is out"
+  "ja": "第8弾を作っています",
+  "en": "Set 8 is in the works"
  },
  "body": [
   {
@@ -10,24 +10,24 @@
    "en": "Thank you, as always, for playing!"
   },
   {
-   "ja": "新しいゲーム『ジブンクロニクル』を公開しました。塔のふもとの町で、ひとりの冒険者の一生を過ごす育成RPGです。一生が終わると一冊の記録帳になって、次の世代の記録帳が始まります。",
-   "en": "My new game, “Jibun Chronicle”, is out. It’s a life-sim RPG where you live one adventurer’s whole life in a town at the foot of a tower. When that life ends, it becomes a single book, and the next generation’s book begins."
+   "ja": "いま、第8弾のカードを作っています。今回は拡張パックで、これまでの弾より枚数を多めにする予定です。できあがったら、またここでお知らせします。",
+   "en": "I’m working on Set 8 right now. It will be an expansion pack, with more cards than the earlier sets. I’ll let you know here when it’s ready."
   },
   {
-   "ja": "TRI-ELEMENTS のモンスターや、一部のキャラクターも登場して活躍しています。",
-   "en": "Some TRI-ELEMENTS monsters and characters show up and play their part, too."
+   "ja": "キャラのイベントも、次の回を準備しています。",
+   "en": "The next Character Event is being prepared, too."
   },
   {
-   "ja": "タイトル画面のいちばん下に、ジブンクロニクルのアイコンを置きました。フリーゲーム夢現で遊べます（PLiCy にもあります）。",
-   "en": "There’s an icon for it at the bottom of the title screen. The English version is on itch.io."
+   "ja": "レギュレーション戦は、これまでの回を1週ずつ順に開いています。12/10（木）からは「鉄旗の陣」です。前に取りこぼした印と景品を、もう一度集められます。",
+   "en": "Regulation Battles now rotate through the earlier rounds, one week each. “Iron Banner Formation” opens Dec 10 (Thu). You can collect the marks and prizes you missed before."
   },
   {
-   "ja": "レギュレーション戦は、11/19（木）から「つぎはぎの宴」（同じ名前のカードは1枚ずつだけ）、11/26（木）から「継ぐ者たち」（第5弾のカードだけ）を開きます。",
-   "en": "Regulation Battles: “Patchwork Feast” (only one copy of each card) opens Nov 19 (Thu), and “The Heirs” (Set 5 cards only) opens Nov 26 (Thu)."
+   "ja": "選定の儀の景品に、新しい絵違いを8枚足しました（12/5 から）。",
+   "en": "Eight new alt-art cards have joined the Daily Rite prizes (from Dec 5)."
   },
   {
-   "ja": "キャラのイベント「おもちゃの国の腕くらべ」は 11/20（木）までです。",
-   "en": "The character event “Toyland Showdown” runs until Nov 20 (Thu)."
+   "ja": "新しいゲーム『ジブンクロニクル』も、タイトル画面のいちばん下のアイコンから遊べます。",
+   "en": "My other game, “Jibun Chronicle”, is one tap away from the icon at the bottom of the title screen."
   },
   {
    "ja": "感想や、気づいたことは、設定の「ひとこと」から送ってください。",
