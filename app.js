@@ -147,6 +147,13 @@
 
   // ---- 更新履歴 ----
   var UPDATES = [
+    ["2026-12-08", "Ver 2.9.0", ["第8弾『あしたの星』", "Set 8: Tomorrow’s Stars"], [
+      ["第8弾『あしたの星』（36枚）を追加しました。次の自分のターンの始めに効果が起きる【予言】のカードたちです。予言は、出したカードが倒されていても起きます。パックはエリア10をクリアすると、ショップに星屑6で並びます", "Added Set 8, “Tomorrow’s Stars” (36 cards), built around [Prophecy] — effects that happen at the start of your next turn, even if the card has been destroyed. Its pack appears in the Shop for 6 Stardust once you clear Area 10."],
+      ["待っている予言は、盤面のまん中の左右に札で出ます。押すと中身の一覧が見られます", "Waiting prophecies appear as chips beside the middle of the board; tap them to see the list."],
+      ["モンスターへのダメージの数字が、そのモンスターの上に出るようになりました", "Damage numbers now appear over the monster that was hit."],
+      ["12/12（土）〜12/25（金）、キャラのイベント第3回「月蝕の夜」を開きます。達人に勝つと、新しいキャラカード「月蝕のユエ」がもらえます", "Character Event #3, “Night of the Eclipse,” runs Dec 12 (Sat) – Dec 25 (Fri). Beat Master to get the new character card “Yue of the Eclipse.”"],
+      ["いくつかの不具合を修正しました", "Fixed a few bugs."]
+    ]],
     ["2026-12-01", "Ver 2.8.4", ["レギュレーション戦「燎原の週」", "Regulation Battle: Week of the Wildfire"], [
       ["12/3（木）〜12/9（水）、炎と無のカードだけで戦うレギュレーション戦「燎原の週」を開きます。印を9つ集めると、絵違いの「紅蓮の総大将 ガルダイン」がもらえます", "From Dec 3 to Dec 9: a Regulation Battle with Fire and Neutral cards only. Collect 9 marks to earn the alt-art Galdine, Crimson Warlord."],
       ["選定の儀の景品に、新しい絵違いを8枚足しました（12/5 から）", "Added 8 new alt-art cards as Daily Rite prizes (from Dec 5)."]

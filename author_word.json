@@ -1,8 +1,8 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "title": {
-  "ja": "第8弾を作っています",
-  "en": "Set 8 is in the works"
+  "ja": "第8弾『あしたの星』、はじまりました",
+  "en": "Set 8, “Tomorrow’s Stars,” is here"
  },
  "body": [
   {
@@ -10,20 +10,20 @@
    "en": "Thank you, as always, for playing!"
   },
   {
-   "ja": "いま、第8弾のカードを作っています。今回は拡張パックで、これまでの弾より枚数を多めにする予定です。できあがったら、またここでお知らせします。",
-   "en": "I’m working on Set 8 right now. It will be an expansion pack, with more cards than the earlier sets. I’ll let you know here when it’s ready."
+   "ja": "第8弾『あしたの星』を出しました。36枚の拡張パックです。新しい印【予言】は、次の自分のターンの始めに効果が起きます。出したカードが倒されていても、予言は止まりません。",
+   "en": "Set 8, “Tomorrow’s Stars,” is out: a 36-card expansion. Its new keyword, [Prophecy], takes effect at the start of your next turn — and it still happens even if the card has been destroyed."
   },
   {
-   "ja": "キャラのイベントも、次の回を準備しています。",
-   "en": "The next Character Event is being prepared, too."
+   "ja": "パックは、エリア10をクリアするとショップに星屑6で並びます。予言を早めるカード、くり返すカード、予言が起きるたびに強くなるカードもあります。いろいろ組み合わせてみてください。",
+   "en": "Its pack appears in the Shop for 6 Stardust once you clear Area 10. There are cards that speed up prophecies, repeat them, and grow stronger each time one happens — try mixing them."
   },
   {
-   "ja": "レギュレーション戦は、これまでの回を1週ずつ順に開いています。12/10（木）からは「鉄旗の陣」です。前に取りこぼした印と景品を、もう一度集められます。",
-   "en": "Regulation Battles now rotate through the earlier rounds, one week each. “Iron Banner Formation” opens Dec 10 (Thu). You can collect the marks and prizes you missed before."
+   "ja": "12/12（土）からは、キャラのイベント第3回「月蝕の夜」です。月蝕のユエが、4つの強さで待っています。",
+   "en": "From Dec 12 (Sat), Character Event #3, “Night of the Eclipse,” begins. Yue of the Eclipse awaits at four levels."
   },
   {
-   "ja": "選定の儀の景品に、新しい絵違いを8枚足しました（12/5 から）。",
-   "en": "Eight new alt-art cards have joined the Daily Rite prizes (from Dec 5)."
+   "ja": "レギュレーション戦は、これまでの回を1週ずつ順に開いています。12/10（木）からは「鉄旗の陣」です。",
+   "en": "Regulation Battles keep rotating through the earlier rounds, one week each. “Iron Banner Formation” opens Dec 10 (Thu)."
   },
   {
    "ja": "新しいゲーム『ジブンクロニクル』も、タイトル画面のいちばん下のアイコンから遊べます。",
