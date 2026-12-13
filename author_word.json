@@ -1,8 +1,8 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-13",
  "title": {
-  "ja": "第8弾『あしたの星』、はじまりました",
-  "en": "Set 8, “Tomorrow’s Stars,” is here"
+  "ja": "ひとことで、イベントの案をいただきました",
+  "en": "Thank you for the event ideas!"
  },
  "body": [
   {
@@ -10,28 +10,28 @@
    "en": "Thank you, as always, for playing!"
   },
   {
-   "ja": "第8弾『あしたの星』を出しました。36枚の拡張パックです。新しい印【予言】は、次の自分のターンの始めに効果が起きます。出したカードが倒されていても、予言は止まりません。",
-   "en": "Set 8, “Tomorrow’s Stars,” is out: a 36-card expansion. Its new keyword, [Prophecy], takes effect at the start of your next turn — and it still happens even if the card has been destroyed."
+   "ja": "「ひとこと」から、キャラのイベントの案をたくさんいただきました。おなじみのキャラたちの「別の姿」と、それぞれの回の名前まで考えてくださっていて、とてもうれしかったです。",
+   "en": "Through Messages, someone sent us a whole set of ideas for Character Events — “other sides” of familiar characters, each with a name for its event. It made my day."
   },
   {
-   "ja": "パックは、エリア10をクリアするとショップに星屑6で並びます。予言を早めるカード、くり返すカード、予言が起きるたびに強くなるカードもあります。いろいろ組み合わせてみてください。",
-   "en": "Its pack appears in the Shop for 6 Stardust once you clear Area 10. There are cards that speed up prophecies, repeat them, and grow stronger each time one happens — try mixing them."
+   "ja": "せっかくなので、これからのキャラのイベントは、この方向で作っていきます。どのキャラが、どんな姿で出てくるかは、お楽しみに。",
+   "en": "So the next Character Events will be built in that direction. Which character shows up, and in what form — stay tuned."
   },
   {
-   "ja": "12/12（土）からは、キャラのイベント第3回「月蝕の夜」です。月蝕のユエが、4つの強さで待っています。",
-   "en": "From Dec 12 (Sat), Character Event #3, “Night of the Eclipse,” begins. Yue of the Eclipse awaits at four levels."
+   "ja": "いまは、キャラのイベント第3回「月蝕の夜」を12/25（金）まで開いています。月蝕のユエが、4つの強さで待っています。",
+   "en": "Character Event #3, “Night of the Eclipse,” runs until Dec 25 (Fri). Yue of the Eclipse awaits at four levels."
   },
   {
-   "ja": "レギュレーション戦は、これまでの回を1週ずつ順に開いています。12/10（木）からは「鉄旗の陣」です。",
-   "en": "Regulation Battles keep rotating through the earlier rounds, one week each. “Iron Banner Formation” opens Dec 10 (Thu)."
+   "ja": "第8弾『あしたの星』のパックは、エリア10をクリアするとショップに並びます。",
+   "en": "The Set 8 “Tomorrow’s Stars” pack appears in the Shop once you clear Area 10."
   },
   {
    "ja": "新しいゲーム『ジブンクロニクル』も、タイトル画面のいちばん下のアイコンから遊べます。",
    "en": "My other game, “Jibun Chronicle”, is one tap away from the icon at the bottom of the title screen."
   },
   {
-   "ja": "感想や、気づいたことは、設定の「ひとこと」から送ってください。",
-   "en": "Send your thoughts or anything you notice from Settings → Message."
+   "ja": "感想や、気づいたこと、「こんなのがあったら」という案も、設定の「ひとこと」から送ってください。",
+   "en": "Thoughts, things you notice, and “wouldn’t it be fun if…” ideas are all welcome from Settings → Message."
   }
  ]
 }
