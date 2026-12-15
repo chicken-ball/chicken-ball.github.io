@@ -147,6 +147,11 @@
 
   // ---- 更新履歴 ----
   var UPDATES = [
+    ["2026-12-15", "Ver 2.9.1", ["週替わりチャレンジに新しい相手", "New Weekly Challenge opponents"], [
+      ["週替わりチャレンジに、第7弾『おくりびの夜』・第8弾『あしたの星』のカードを使った新しい相手を15デッキ追加しました。1月11日の週から順番に登場します", "Added 15 new Weekly Challenge decks built with cards from Set 7 and Set 8. They appear one per week starting the week of January 11."],
+      ["1月・2月の週の1位賞に、新しい絵違いカードを用意しました", "New alternate-art cards are ready as weekly #1 prizes for January and February."],
+      ["いくつかの不具合を修正しました", "Fixed a few bugs."]
+    ]],
     ["2026-12-08", "Ver 2.9.0", ["第8弾『あしたの星』", "Set 8: Tomorrow’s Stars"], [
       ["第8弾『あしたの星』（36枚）を追加しました。次の自分のターンの始めに効果が起きる【予言】のカードたちです。予言は、出したカードが倒されていても起きます。パックはエリア10をクリアすると、ショップに星屑6で並びます", "Added Set 8, “Tomorrow’s Stars” (36 cards), built around [Prophecy] — effects that happen at the start of your next turn, even if the card has been destroyed. Its pack appears in the Shop for 6 Stardust once you clear Area 10."],
       ["待っている予言は、盤面のまん中の左右に札で出ます。押すと中身の一覧が見られます", "Waiting prophecies appear as chips beside the middle of the board; tap them to see the list."],
