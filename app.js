@@ -147,6 +147,10 @@
 
   // ---- 更新履歴 ----
   var UPDATES = [
+    ["2026-12-20", "Ver 2.9.2", ["レギュレーション戦「魂を絶やさぬ者」", "Regulation Battle “Keepers of the Soul”"], [
+      ["12月24日から30日まで、レギュレーション戦 第6回「魂を絶やさぬ者」を開きます。墓地にかかわるカードを15枚以上入れて戦う1週間です（予告は23日から）", "Regulation Battle #6, “Keepers of the Soul”, runs December 24–30: a week of decks with at least 15 graveyard cards (preview from the 23rd)."],
+      ["印9つの景品に、新しい絵違い「大樹の後継」を用意しました", "A new alt-art Heir of the Great Tree is the 9-mark prize."]
+    ]],
     ["2026-12-15", "Ver 2.9.1", ["週替わりチャレンジに新しい相手", "New Weekly Challenge opponents"], [
       ["週替わりチャレンジに、第7弾『おくりびの夜』・第8弾『あしたの星』のカードを使った新しい相手を15デッキ追加しました。1月11日の週から順番に登場します", "Added 15 new Weekly Challenge decks built with cards from Set 7 and Set 8. They appear one per week starting the week of January 11."],
       ["1月・2月の週の1位賞に、新しい絵違いカードを用意しました", "New alternate-art cards are ready as weekly #1 prizes for January and February."],
